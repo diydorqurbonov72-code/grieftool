@@ -1,0 +1,11 @@
+node_modules/
+.next/
+runtime/
+*.zip
+data/
+.env*
+!.env.example
+test-results/
+
+# Minecraft plugin build output
+minecraft-plugin/target/
